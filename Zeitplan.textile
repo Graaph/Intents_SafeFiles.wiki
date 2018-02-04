@@ -1,7 +1,7 @@
 Wir haben unser Projekt in 4 Aufgabenteile aufgeteilt, an denen wir unseren Zeitplan orientiert haben. 
-1. Die Eingabe der Daten uber ein Textfeld--> geplannt war hier spätenstens die Zwischenpräsentation am 5.12.
-2. Das Speichern der Daten in einem erstellten Ordner--> Diese Aufgabe sollte über die Weihnachtsferien erledigt werden.   
-3. Das Anzeigen der gespiecherten Daten über ein Listview o.a. --> Für diesen Teil haten wir den 9.01.18 angepeilt 
-Der 4. Teil sind Zusatzfunktionen wie z.B die "Share"- Funktion--> Dieser letzte Teil sollte bis 22.01. fertig gestellt  werden. 
+1. Die Eingabe der Daten uber ein Textfeld-> geplannt war hier spätenstens die Zwischenpräsentation am 5.12.
+2. Das Speichern der Daten in einem erstellten Ordner-> Diese Aufgabe sollte über die Weihnachtsferien erledigt werden.   
+3. Das Anzeigen der gespiecherten Daten über ein Listview o.a.->Für diesen Teil haten wir den 9.01.18 angepeilt 
+Der 4. Teil sind Zusatzfunktionen wie z.B die "Share"- Funktion-> Dieser letzte Teil sollte bis 22.01. fertig gestellt  werden. 
 Für die restliche Woche bis zur Präsentation war ausgiebiges Testen angesetzt. 
 Vor allem durch unerwartet große Problem mt dem Speichern hat sich alles ab Teil 2 nach hinten verzögert. So hatten wir die erste Version mit funktionierender Speichermethode erst im neuen Jahr. Und das Anzeigen hat erst am 25.1 problemlos funktioniert. Ab hier haben wir angefangen Aufgaben effektiver zu verteilen und immer mehr mit github gearbeitet. Dadurch haben wir es geschafft in den letzten Tagen noch einige Zusatzfunktionen zu implementieren(Share,Edit,Delete). Das Testen auf Bugs hat jedoch nicht mehr genung Zeit bekommen um alle Fehler zu finden.
