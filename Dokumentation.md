@@ -7,13 +7,13 @@ Mitarbeiter: Nicolas Schilling, Felix Kahlert, Julian Willingmann
 
 
 Zu Beginn des Projekts wurde sich innerhalb der Gruppe auf eine gemeinsame Idee für eine App geeinigt und diese wurde schnell gefunden. Da kein Gruppenmitglied über die fortgeschrittenen Java-Kenntnisse verfügte, die nötig gewesen wären ein komplizierteres Projekt umzusetzen, wurde sich darauf geeinigt, ein realistischeres und übersichtlicheres Projekt zu wählen, eine Notiz-App.
-Diese sollte die Funktionen Speichern, Löschen, Editieren und eine Sharing-Funktion
+Diese sollte die Funktionen Speichern, Löschen, Editieren und eine Sharing-Funktion besitzen.
 
 Phase 1 (Mockups, Skizzen, Recherche, Ideensammlung, erste Schritte)
 
 Zunächst wurden Skizzen und Mockups angefertigt um sich eine grobe Vorstellung über die möglichen Funktionen der App klar zu werden und um ein Design-Konzept zu entwickeln.
  Ungefähr zeitgleich wurde mit der Entwicklung der App in Android-Studio begonnen. Dabei konnte sehr schnell ein Textfeld mit Ausgabe (in einem TextView) realisiert werden, allerdings noch keine Notizen gespeichert werden.
-Dieses Problem zog sich über Wochen hinweg und konnte schließlich gelöst werden (Einstellungen in den Emulatoren, Speicherfreigabe für die App) wenn auch nicht so wie geplant (eigentlich sollten NuterInnen bei der Installation der App gefragt werden, ob sie den Gerätespeicher freigeben wollen)s
+Dieses Problem zog sich über Wochen hinweg und konnte schließlich gelöst werden (Einstellungen in den Emulatoren, Speicherfreigabe für die App) wenn auch nicht so wie geplant (eigentlich sollten NutzerInnen bei der Installation der App gefragt werden, ob sie den Gerätespeicher freigeben wollen).
 
 Phase 2 (Coding, Design)
 	
