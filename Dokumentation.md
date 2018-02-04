@@ -42,5 +42,12 @@ Dann wurden noch kleinere Verbesserungen vorgenommen:
 
 
 
+Links
+Präsentation: http://bit.ly/2nAQBS8
+Mockups: http://bit.ly/2DYFFbj
+         http://bit.ly/2s6yI2m
+
+
+
 
 	
